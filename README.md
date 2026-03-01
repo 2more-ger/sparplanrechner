@@ -10,6 +10,9 @@ Ein moderner, interaktiver Sparplanrechner zur quantitativen Vermögensprojektio
 - **Detailliertes Datenblatt:** Wechsel zwischen jährlicher Zusammenfassung und hochauflösender monatlicher Einzelansicht.
 - **Responsive Design:** Optimiert für Desktop und mobile Endgeräte.
 
+## Demo / Onlineversion:
+https://tdunder.de/sparplanrechner/
+
 ## 🛠 Technologie-Stack
 
 - **Framework:** [React](https://reactjs.org/)
