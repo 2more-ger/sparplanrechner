@@ -1,16 +1,48 @@
-# React + Vite
+# 📈 Sparplanrechner Pro
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Ein moderner, interaktiver Sparplanrechner zur quantitativen Vermögensprojektion und Szenario-Planung. Entwickelt für präzise Finanzanalysen unter Berücksichtigung von Zinseszins und Inflation.
 
-Currently, two official plugins are available:
+## ✨ Highlights
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- **Präzise Projektion:** Visualisierung von Nominalwert, realer Kaufkraft und investiertem Kapital.
+- **Inflations-Check:** Berechnet automatisch den Realwert deines Vermögens basierend auf deiner Inflationserwartung.
+- **Interaktive Zielplanung:** Berechne, wie lange du für dein Zielkapital sparen musst – oder wie viel du in einer bestimmten Zeit erreichst.
+- **Detailliertes Datenblatt:** Wechsel zwischen jährlicher Zusammenfassung und hochauflösender monatlicher Einzelansicht.
+- **Responsive Design:** Optimiert für Desktop und mobile Endgeräte.
 
-## React Compiler
+## 🛠 Technologie-Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Framework:** [React](https://reactjs.org/)
+- **Build-Tool:** [Vite](https://vitejs.dev/)
+- **Styling:** [Tailwind CSS](https://tailwindcss.com/)
+- **Charts:** [Recharts](https://recharts.org/)
+- **Icons:** [Lucide React](https://lucide.dev/)
 
-## Expanding the ESLint configuration
+## 🚀 Schnelleinstieg
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Lokal entwickeln
+
+1.  **Abhängigkeiten installieren:**
+    ```bash
+    npm install
+    ```
+
+2.  **Entwicklungsserver starten:**
+    ```bash
+    npm run dev
+    ```
+    Die App ist dann unter `http://localhost:5173` erreichbar.
+
+### Für Hosting vorbereiten (z.B. Strato)
+
+Um eine statische Version für deinen Webspace zu erstellen:
+
+1.  **Build ausführen:**
+    ```bash
+    npm run build
+    ```
+2.  **Hochladen:** Kopiere alle Dateien aus dem neu erstellten Ordner **`dist/`** auf deinen FTP-Server.
+
+---
+
+*Erstellt mit ❤️ für einfache und transparente Finanzplanung.*
